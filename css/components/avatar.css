@@ -1,0 +1,13 @@
+/* =============================================
+   avatar.css
+   Photo de profil circulaire
+   ============================================= */
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 4px solid #6B1C2F;   /* bordure bordeaux */
+}

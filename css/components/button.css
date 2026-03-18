@@ -1,0 +1,20 @@
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background-color: #2C5F2E;   /* vert principal */
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #6B1C2F;   /* passe en bordeaux au survol */
+  color: white;
+}

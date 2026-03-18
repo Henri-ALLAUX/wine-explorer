@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WineExplorer</title>
+  <!-- Un seul lien CSS — style.css importe tout le reste -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="container">
+      <a href="#" class="nav-logo">WineExplorer</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#regions">Regions</a></li>
+        <li><a href="#expert">Expert</a></li>
+        <li><a href="#" class="btn">Discover Wines</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="banner">
+    <div class="container">
+      <h1>Discover the World of Wine</h1>
+      <h2>Curated guides, tasting notes and expert advice — in one place.</h2>
+      <a href="#" class="btn">Start Exploring</a>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About WineExplorer</h2>
+      <p>
+        WineExplorer is your personal guide to discovering wines from around the world.
+        Whether you're a complete beginner or a seasoned enthusiast, we help you find
+        the right bottle every time. No jargon, just good wine.
+      </p>
+      <a href="#" class="btn">Discover Wines</a>
+    </div>
+  </section>
+
+  <!-- =============================================
+       REGIONS — grille de cartes (flexbox)
+  ============================================== -->
+  <section class="regions" id="regions">
+    <div class="container">
+      <h2>Iconic Wine Regions</h2>
+      <p class="subtitle">Explore the greatest wine regions of the world.</p>
+
+      <div class="cards">
+
+
+        <div class="card">
+          <img src="images/Bordeaux.jpg" alt="Bordeaux">
+          <h3>Bordeaux</h3>
+        </div>
+
+
+        <div class="card">
+          <img src="images/toscane.jpg" alt="Tuscany">
+          <h3>Tuscany</h3>
+        </div>
+
+        <div class="card">
+          <img src="images/napa.jpg" alt="Napa Valley">
+          <h3>Napa Valley</h3>
+        </div>
+
+        <div class="card">
+          <img src="images/bourgogne.jpg" alt="Burgundy">
+          <h3>Burgundy</h3>
+        </div>
+
+
+        <div class="card">
+          <img src="images/rioja.jpg" alt="Rioja">
+          <h3>Rioja</h3>
+        </div>
+
+        <div class="card">
+          <img src="images/mosel.jpg" alt="Mosel">
+          <h3>Mosel</h3>
+        </div>
+
+      </div><!-- fin .cards -->
+    </div>
+  </section>
+
+  <section class="expert" id="expert">
+    <div class="container">
+      <h2>My idole</h2>
+      <div class="expert-card">
+        <img
+          class="avatar"
+          src="images/idol.jpg"
+          alt="Florent Martin"
+        >
+
+        <div class="expert-info">
+          <h3>Florent Martin</h3>
+          <p class="expert-role">French Champion· Lead Sommelier</p>
+          <p>
+          François Martin is a renowned sommelier who was awarded Best Sommelier of France, a prestigious title in the wine world.
+          He is known for his expertise in food and wine pairings and his deep knowledge of wine regions.
+          His career inspires many people who aspire to work in the field of sommellerie.
+          </p>
+          <a href="#" class="btn">Discover Wines</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>WineExplorer</p>
+    </div>
+  </footer>
+
+</body>
+</html>
